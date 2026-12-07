@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 👋 Hey, I'm Odom
+# 👋 Hello, I'm Odom
 
 ### Full-Stack Developer | Mobile Developer
 
